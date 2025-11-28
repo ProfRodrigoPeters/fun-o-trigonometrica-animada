@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e1e;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+canvas {
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    background-color: #1e1e1e;
+    border-radius: 8px;
+}
+
+.controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    z-index: 10;
+    align-items: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 4px;
+    transition: background 0.2s;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ffffff;
+}
+
+.toggle-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.1);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+input[type="checkbox"] {
+    transform: scale(1.5);
+    cursor: pointer;
+}
+
+.info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 1.2rem;
+    pointer-events: none;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #FFFF00;
+}
+
+#angle-text-rad {
+    color: #aaa; 
+    font-size: 0.9em; 
+    margin-bottom: 5px;
+}
+
+#sin-text {
+    color: #ff5555; 
+    font-weight: bold;
+}
+
+.application-note {
+    display: none; /* Começa oculto */
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 1rem;
+    color: #aaa;
+    max-width: 300px;
+    text-align: right;
+    pointer-events: none;
+}
+
+.application-note strong {
+    color: #4CAF50;
+}

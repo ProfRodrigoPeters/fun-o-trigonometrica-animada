@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seno: Radianos e Aplicação Prática</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="info">
+        <div id="angle-text-deg">θ = 0°</div>
+        <div id="angle-text-rad">0.00 rad (0.00π)</div>
+        <div id="sin-text">sen(θ) = 0.00</div>
+    </div>
+
+    <div class="application-note" id="app-note">
+        <strong>Aplicação: Movimento Harmônico Simples</strong><br>
+        A posição vertical da massa presa à mola segue exatamente a função seno, ignorando o atrito.
+    </div>
+
+    <canvas id="simCanvas"></canvas>
+
+    <div class="controls">
+        <button onclick="togglePause()">⏯ Pausar</button>
+        <button onclick="resetSim()">↺ Reiniciar</button>
+        
+        <div class="toggle-container">
+            <input type="checkbox" id="showSpring" onchange="toggleSpring()">
+            <label for="showSpring">Mostrar Mola (Física)</label>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
